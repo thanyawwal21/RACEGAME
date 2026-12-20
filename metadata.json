@@ -1,0 +1,6 @@
+{
+  "name": "Will Run Till Done",
+  "description": "High-speed 2.5D jumping car combat racing across an endless procedurally changing desert canyon track with day/night modes and PeerJS multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
